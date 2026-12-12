@@ -1,0 +1,91 @@
+/* Page container spacing for desktop readability */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1280px;
+}
+
+/* Header hierarchy */
+.fd-header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.fd-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0 0 0.25rem 0;
+    letter-spacing: -0.02em;
+}
+
+.fd-subtitle {
+    font-size: 0.95rem;
+    color: #475569;
+    margin: 0;
+}
+
+/* KPI Card */
+.fd-kpi-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    transition: border-color 0.15s ease;
+}
+
+.fd-kpi-card:hover {
+    border-color: #CBD5E1;
+}
+
+.fd-kpi-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748B;
+    margin-bottom: 0.4rem;
+}
+
+.fd-kpi-value {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.2;
+}
+
+.fd-kpi-helper {
+    font-size: 0.82rem;
+    color: #475569;
+    margin-top: 0.35rem;
+}
+
+/* Sidebar brand block */
+.fd-brand {
+    padding: 0.25rem 0 1rem 0;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: 1rem;
+}
+
+.fd-brand-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0F172A;
+    margin: 0;
+}
+
+.fd-brand-tag {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin: 0.15rem 0 0 0;
+}
+
+/* Section subheadings */
+.fd-section-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #0F172A;
+    margin: 0.25rem 0 0.75rem 0;
+}
